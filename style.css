@@ -1,0 +1,61 @@
+.inblock{
+    display: flex;
+    justify-content: space-around;
+     pad: 10px auto;
+}
+
+.block h1{
+   
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+    width: 500px;
+    box-shadow: 6px 3px 5px 4px black;
+    
+    
+}
+
+.h22{
+    display: flex;
+    justify-content: center;
+    text-shadow: 2px 3px 4px white;
+
+    
+
+}
+
+.body{
+    position: relative;
+   
+
+}
+.onbir{
+background-color: red;
+position: absolute;
+border-radius: 50%;
+padding: 20px;
+color: white;
+top: -20px;
+right: -15px;
+}
+
+.biryuzonuch{
+   background-color: red;
+position: absolute;
+border-radius: 45%;
+padding: 20px;
+color: white;
+top: -20px;
+right: 45px; 
+}
+
+.olti{
+    background-color: red;
+position: absolute;
+border-radius: 45%;
+padding: 20px;
+color: white;
+top: 30px;
+right: 35px;
+}
